@@ -1,0 +1,14 @@
+{
+  "path_c_regime_beta_benchmark": 3.49,
+  "spec_d_b_regime_beta": -17.375228550592052,
+  "retention_pct": 497.8575515928954,
+  "star_ufa_beta_d_a": 0.9573385594078458,
+  "star_ufa_p_d_a": 0.837192791929549,
+  "star_trade_beta_d_a": -4.405493110775138,
+  "star_trade_p_d_a": 0.367027613754068,
+  "max_ext_beta_d_a": -3.936307216890306,
+  "max_ext_p_d_a": 0.11317205878158387,
+  "selected_disposition": [
+    "3_allocation_does_not_explain_regime"
+  ]
+}
