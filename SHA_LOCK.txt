@@ -1,0 +1,44 @@
+NBA Cap Phase Offset — pre-reg lock chain
+==========================================
+
+## Path B v1.0 — initial pre-reg lock
+
+Pre-registration file: PRE_REG_PATH_B_LOCKED.md
+Commit SHA:            3a9547a
+Locked at:             2026-06-02
+Signed off by:         mr.nathanhumphrey@gmail.com
+Repo:                  D:/NBA_Cap_Phase (local-only at this stage; no remote)
+Filed by:              Claude Code (claude-opus-4-7[1m])
+
+Pre-fire artifacts committed at this SHA (before any t+k outcome lookup):
+- data/clearance_events_path_b_additions.csv         (10 added events)
+- data/event_regime_classification.csv               (30 total events: FS/SR/Hybrid)
+- data/event_controls.csv                            (30 total events: coach/GM/lottery)
+
+Path A artifacts at this SHA (exploratory eyeball, pre-pre-reg):
+- data/clearance_events_path_a.csv                   (20 hand-curated events)
+- data/team_net_rating_panel.csv                     (10 seasons 2015-16 to 2024-25)
+- data/event_study_path_a_*.csv                      (per-event + aggregate + peak lags)
+- figures/event_study_path_a.png
+
+Path B fire scope (locked):
+- b-ref scrape backfill of 2012-2014 SRS for the 3 pre-2015 events
+- Expanded event-study mean Net Rating curve + IQR + per-regime overlay
+- Per-event peak-lag histogram split by regime
+- KS test on FS vs SR peak-lag distributions (alpha = 0.05)
+- OLS regression of lag-to-recovery on regime + controls
+- Disposition selection from §2.6 six-bucket cascade
+
+Discipline:
+- No event additions after fire
+- No regime re-classification after seeing t+k outcomes
+- No partial-out specification changes after seeing regime coefficient
+- Walk-back rescue forbidden
+- Single-batch fire, no re-runs
+
+Verification:
+    git -C "D:/NBA_Cap_Phase" show 3a9547a -- \
+        PRE_REG_PATH_B_LOCKED.md \
+        data/clearance_events_path_b_additions.csv \
+        data/event_regime_classification.csv \
+        data/event_controls.csv
