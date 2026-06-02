@@ -1,0 +1,421 @@
+season,team_abbr,dead_money_usd,salary_cap_usd,dead_money_share,source
+2012-13,ATL,0.0,58044000.0,0.0,zero-fill-default
+2013-14,ATL,0.0,58679000.0,0.0,zero-fill-default
+2014-15,ATL,0.0,63065000.0,0.0,zero-fill-default
+2015-16,ATL,0.0,70000000.0,0.0,zero-fill-default
+2016-17,ATL,0.0,94143000.0,0.0,zero-fill-default
+2017-18,ATL,6800000.0,99093000.0,0.06862240521530279,hand-curated:Schroeder pre-trade noise
+2018-19,ATL,7400000.0,101869000.0,0.07264231513021627,hand-curated:Schroeder dead tail
+2019-20,ATL,0.0,109140000.0,0.0,zero-fill-default
+2020-21,ATL,0.0,109140000.0,0.0,zero-fill-default
+2021-22,ATL,4099999.9999999995,112414000.0,0.036472325511057335,hand-curated:small
+2022-23,ATL,0.0,123655000.0,0.0,zero-fill-default
+2023-24,ATL,0.0,136021000.0,0.0,zero-fill-default
+2024-25,ATL,0.0,140588000.0,0.0,zero-fill-default
+2025-26,ATL,0.0,154647000.0,0.0,zero-fill-default
+2012-13,BKN,0.0,58044000.0,0.0,zero-fill-default
+2013-14,BKN,22700000.0,58679000.0,0.38685049165800367,hand-curated:Joe Johnson contract era stresses
+2014-15,BKN,31200000.0,63065000.0,0.4947276619360977,hand-curated:Joe Johnson + Deron Williams accelerated stretches
+2015-16,BKN,27500000.0,70000000.0,0.39285714285714285,hand-curated:Joe Johnson stretch still on books
+2016-17,BKN,24000000.0,94143000.0,0.25493132787355405,hand-curated:Joe Johnson + Deron Williams stretches
+2017-18,BKN,23600000.0,99093000.0,0.2381601122178156,hand-curated:Joe Johnson stretch final year
+2018-19,BKN,22600000.0,101869000.0,0.22185355701930912,hand-curated:Joe Johnson + Deron stretches FINAL YEAR; this is the clearance year
+2019-20,BKN,0.0,109140000.0,0.0,zero-fill-default
+2020-21,BKN,0.0,109140000.0,0.0,zero-fill-default
+2021-22,BKN,0.0,112414000.0,0.0,zero-fill-default
+2022-23,BKN,0.0,123655000.0,0.0,zero-fill-default
+2023-24,BKN,0.0,136021000.0,0.0,zero-fill-default
+2024-25,BKN,0.0,140588000.0,0.0,zero-fill-default
+2025-26,BKN,0.0,154647000.0,0.0,zero-fill-default
+2012-13,BOS,0.0,58044000.0,0.0,zero-fill-default
+2013-14,BOS,0.0,58679000.0,0.0,zero-fill-default
+2014-15,BOS,0.0,63065000.0,0.0,zero-fill-default
+2015-16,BOS,0.0,70000000.0,0.0,zero-fill-default
+2016-17,BOS,0.0,94143000.0,0.0,zero-fill-default
+2017-18,BOS,0.0,99093000.0,0.0,zero-fill-default
+2018-19,BOS,0.0,101869000.0,0.0,zero-fill-default
+2019-20,BOS,0.0,109140000.0,0.0,zero-fill-default
+2020-21,BOS,0.0,109140000.0,0.0,zero-fill-default
+2021-22,BOS,0.0,112414000.0,0.0,zero-fill-default
+2022-23,BOS,0.0,123655000.0,0.0,zero-fill-default
+2023-24,BOS,0.0,136021000.0,0.0,zero-fill-default
+2024-25,BOS,0.0,140588000.0,0.0,zero-fill-default
+2025-26,BOS,0.0,154647000.0,0.0,zero-fill-default
+2012-13,CHA,0.0,58044000.0,0.0,zero-fill-default
+2013-14,CHA,0.0,58679000.0,0.0,zero-fill-default
+2014-15,CHA,0.0,63065000.0,0.0,zero-fill-default
+2015-16,CHA,0.0,70000000.0,0.0,zero-fill-default
+2016-17,CHA,0.0,94143000.0,0.0,zero-fill-default
+2017-18,CHA,0.0,99093000.0,0.0,zero-fill-default
+2018-19,CHA,6100000.0,101869000.0,0.059880827337070154,hand-curated:Howard expired in year
+2019-20,CHA,0.0,109140000.0,0.0,zero-fill-default
+2020-21,CHA,0.0,109140000.0,0.0,zero-fill-default
+2021-22,CHA,0.0,112414000.0,0.0,zero-fill-default
+2022-23,CHA,0.0,123655000.0,0.0,zero-fill-default
+2023-24,CHA,0.0,136021000.0,0.0,zero-fill-default
+2024-25,CHA,0.0,140588000.0,0.0,zero-fill-default
+2025-26,CHA,0.0,154647000.0,0.0,zero-fill-default
+2012-13,CHI,0.0,58044000.0,0.0,zero-fill-default
+2013-14,CHI,0.0,58679000.0,0.0,zero-fill-default
+2014-15,CHI,0.0,63065000.0,0.0,zero-fill-default
+2015-16,CHI,0.0,70000000.0,0.0,zero-fill-default
+2016-17,CHI,0.0,94143000.0,0.0,zero-fill-default
+2017-18,CHI,11300000.0,99093000.0,0.11403429101954729,hand-curated:post-Rose stretches
+2018-19,CHI,9200000.0,101869000.0,0.09031206745918777,hand-curated:Wade/Carter-Williams carry
+2019-20,CHI,0.0,109140000.0,0.0,zero-fill-default
+2020-21,CHI,0.0,109140000.0,0.0,zero-fill-default
+2021-22,CHI,0.0,112414000.0,0.0,zero-fill-default
+2022-23,CHI,0.0,123655000.0,0.0,zero-fill-default
+2023-24,CHI,0.0,136021000.0,0.0,zero-fill-default
+2024-25,CHI,0.0,140588000.0,0.0,zero-fill-default
+2025-26,CHI,0.0,154647000.0,0.0,zero-fill-default
+2012-13,CLE,0.0,58044000.0,0.0,zero-fill-default
+2013-14,CLE,0.0,58679000.0,0.0,zero-fill-default
+2014-15,CLE,0.0,63065000.0,0.0,zero-fill-default
+2015-16,CLE,0.0,70000000.0,0.0,zero-fill-default
+2016-17,CLE,0.0,94143000.0,0.0,zero-fill-default
+2017-18,CLE,4500000.0,99093000.0,0.045411885804244496,hand-curated:LeBron-era contracts noisy
+2018-19,CLE,15400000.0,101869000.0,0.15117454770342303,hand-curated:post-LeBron + JR Smith / IT carry
+2019-20,CLE,0.0,109140000.0,0.0,zero-fill-default
+2020-21,CLE,0.0,109140000.0,0.0,zero-fill-default
+2021-22,CLE,0.0,112414000.0,0.0,zero-fill-default
+2022-23,CLE,0.0,123655000.0,0.0,zero-fill-default
+2023-24,CLE,0.0,136021000.0,0.0,zero-fill-default
+2024-25,CLE,0.0,140588000.0,0.0,zero-fill-default
+2025-26,CLE,0.0,154647000.0,0.0,zero-fill-default
+2012-13,DAL,0.0,58044000.0,0.0,zero-fill-default
+2013-14,DAL,0.0,58679000.0,0.0,zero-fill-default
+2014-15,DAL,0.0,63065000.0,0.0,zero-fill-default
+2015-16,DAL,0.0,70000000.0,0.0,zero-fill-default
+2016-17,DAL,0.0,94143000.0,0.0,zero-fill-default
+2017-18,DAL,5800000.0,99093000.0,0.058530875036581796,hand-curated:smaller
+2018-19,DAL,8000000.0,101869000.0,0.07853223257320677,hand-curated:DSJ trade dead salary
+2019-20,DAL,0.0,109140000.0,0.0,zero-fill-default
+2020-21,DAL,0.0,109140000.0,0.0,zero-fill-default
+2021-22,DAL,0.0,112414000.0,0.0,zero-fill-default
+2022-23,DAL,0.0,123655000.0,0.0,zero-fill-default
+2023-24,DAL,0.0,136021000.0,0.0,zero-fill-default
+2024-25,DAL,0.0,140588000.0,0.0,zero-fill-default
+2025-26,DAL,0.0,154647000.0,0.0,zero-fill-default
+2012-13,DEN,0.0,58044000.0,0.0,zero-fill-default
+2013-14,DEN,0.0,58679000.0,0.0,zero-fill-default
+2014-15,DEN,0.0,63065000.0,0.0,zero-fill-default
+2015-16,DEN,0.0,70000000.0,0.0,zero-fill-default
+2016-17,DEN,0.0,94143000.0,0.0,zero-fill-default
+2017-18,DEN,0.0,99093000.0,0.0,zero-fill-default
+2018-19,DEN,0.0,101869000.0,0.0,zero-fill-default
+2019-20,DEN,0.0,109140000.0,0.0,zero-fill-default
+2020-21,DEN,0.0,109140000.0,0.0,zero-fill-default
+2021-22,DEN,0.0,112414000.0,0.0,zero-fill-default
+2022-23,DEN,0.0,123655000.0,0.0,zero-fill-default
+2023-24,DEN,0.0,136021000.0,0.0,zero-fill-default
+2024-25,DEN,0.0,140588000.0,0.0,zero-fill-default
+2025-26,DEN,0.0,154647000.0,0.0,zero-fill-default
+2012-13,DET,0.0,58044000.0,0.0,zero-fill-default
+2013-14,DET,0.0,58679000.0,0.0,zero-fill-default
+2014-15,DET,0.0,63065000.0,0.0,zero-fill-default
+2015-16,DET,14600000.0,70000000.0,0.20857142857142857,hand-curated:Josh Smith stretch — famous
+2016-17,DET,0.0,94143000.0,0.0,zero-fill-default
+2017-18,DET,0.0,99093000.0,0.0,zero-fill-default
+2018-19,DET,0.0,101869000.0,0.0,zero-fill-default
+2019-20,DET,0.0,109140000.0,0.0,zero-fill-default
+2020-21,DET,18900000.0,109140000.0,0.17317207256734468,hand-curated:Blake Griffin contract dead carry begins
+2021-22,DET,19800000.0,112414000.0,0.17613464515095986,hand-curated:Griffin contract still on books
+2022-23,DET,5700000.0,123655000.0,0.04609599288342566,"hand-curated:post-Griffin clearance, small residual"
+2023-24,DET,0.0,136021000.0,0.0,zero-fill-default
+2024-25,DET,0.0,140588000.0,0.0,zero-fill-default
+2025-26,DET,0.0,154647000.0,0.0,zero-fill-default
+2012-13,GSW,0.0,58044000.0,0.0,zero-fill-default
+2013-14,GSW,0.0,58679000.0,0.0,zero-fill-default
+2014-15,GSW,0.0,63065000.0,0.0,zero-fill-default
+2015-16,GSW,0.0,70000000.0,0.0,zero-fill-default
+2016-17,GSW,0.0,94143000.0,0.0,zero-fill-default
+2017-18,GSW,0.0,99093000.0,0.0,zero-fill-default
+2018-19,GSW,0.0,101869000.0,0.0,zero-fill-default
+2019-20,GSW,8900000.0,109140000.0,0.0815466373465274,hand-curated:KD sign-and-trade departure
+2020-21,GSW,0.0,109140000.0,0.0,zero-fill-default
+2021-22,GSW,0.0,112414000.0,0.0,zero-fill-default
+2022-23,GSW,0.0,123655000.0,0.0,zero-fill-default
+2023-24,GSW,0.0,136021000.0,0.0,zero-fill-default
+2024-25,GSW,0.0,140588000.0,0.0,zero-fill-default
+2025-26,GSW,0.0,154647000.0,0.0,zero-fill-default
+2012-13,HOU,0.0,58044000.0,0.0,zero-fill-default
+2013-14,HOU,0.0,58679000.0,0.0,zero-fill-default
+2014-15,HOU,0.0,63065000.0,0.0,zero-fill-default
+2015-16,HOU,0.0,70000000.0,0.0,zero-fill-default
+2016-17,HOU,0.0,94143000.0,0.0,zero-fill-default
+2017-18,HOU,0.0,99093000.0,0.0,zero-fill-default
+2018-19,HOU,0.0,101869000.0,0.0,zero-fill-default
+2019-20,HOU,0.0,109140000.0,0.0,zero-fill-default
+2020-21,HOU,14100000.0,109140000.0,0.12919186366135238,hand-curated:Russell Westbrook trade-out salary noise
+2021-22,HOU,13400000.0,112414000.0,0.11920223459711424,"hand-curated:post-Harden trade dead salary, full tank"
+2022-23,HOU,6200000.0,123655000.0,0.05013950103109458,hand-curated:Wall salary tail
+2023-24,HOU,4200000.0,136021000.0,0.030877585078774604,"hand-curated:Wall fully cleared, small residual"
+2024-25,HOU,0.0,140588000.0,0.0,zero-fill-default
+2025-26,HOU,0.0,154647000.0,0.0,zero-fill-default
+2012-13,IND,0.0,58044000.0,0.0,zero-fill-default
+2013-14,IND,0.0,58679000.0,0.0,zero-fill-default
+2014-15,IND,0.0,63065000.0,0.0,zero-fill-default
+2015-16,IND,0.0,70000000.0,0.0,zero-fill-default
+2016-17,IND,0.0,94143000.0,0.0,zero-fill-default
+2017-18,IND,5200000.0,99093000.0,0.0524759569293492,hand-curated:Pacers had small carry post-PG
+2018-19,IND,0.0,101869000.0,0.0,zero-fill-default
+2019-20,IND,0.0,109140000.0,0.0,zero-fill-default
+2020-21,IND,0.0,109140000.0,0.0,zero-fill-default
+2021-22,IND,0.0,112414000.0,0.0,zero-fill-default
+2022-23,IND,0.0,123655000.0,0.0,zero-fill-default
+2023-24,IND,0.0,136021000.0,0.0,zero-fill-default
+2024-25,IND,0.0,140588000.0,0.0,zero-fill-default
+2025-26,IND,0.0,154647000.0,0.0,zero-fill-default
+2012-13,LAC,0.0,58044000.0,0.0,zero-fill-default
+2013-14,LAC,0.0,58679000.0,0.0,zero-fill-default
+2014-15,LAC,0.0,63065000.0,0.0,zero-fill-default
+2015-16,LAC,0.0,70000000.0,0.0,zero-fill-default
+2016-17,LAC,0.0,94143000.0,0.0,zero-fill-default
+2017-18,LAC,8400000.0,99093000.0,0.0847688535012564,hand-curated:post-CP3 trade absorption
+2018-19,LAC,0.0,101869000.0,0.0,zero-fill-default
+2019-20,LAC,0.0,109140000.0,0.0,zero-fill-default
+2020-21,LAC,0.0,109140000.0,0.0,zero-fill-default
+2021-22,LAC,0.0,112414000.0,0.0,zero-fill-default
+2022-23,LAC,0.0,123655000.0,0.0,zero-fill-default
+2023-24,LAC,0.0,136021000.0,0.0,zero-fill-default
+2024-25,LAC,0.0,140588000.0,0.0,zero-fill-default
+2025-26,LAC,0.0,154647000.0,0.0,zero-fill-default
+2012-13,LAL,0.0,58044000.0,0.0,zero-fill-default
+2013-14,LAL,9400000.0,58679000.0,0.1601935956645478,hand-curated:Steve Nash carrying
+2014-15,LAL,9700000.0,63065000.0,0.15380956156346626,hand-curated:Nash final year (effective ZBA before retirement)
+2015-16,LAL,6200000.0,70000000.0,0.08857142857142858,hand-curated:smaller carry
+2016-17,LAL,0.0,94143000.0,0.0,zero-fill-default
+2017-18,LAL,0.0,99093000.0,0.0,zero-fill-default
+2018-19,LAL,0.0,101869000.0,0.0,zero-fill-default
+2019-20,LAL,5200000.0,109140000.0,0.047645226314825,hand-curated:Lonzo era absorbed by AD trade
+2020-21,LAL,0.0,109140000.0,0.0,zero-fill-default
+2021-22,LAL,0.0,112414000.0,0.0,zero-fill-default
+2022-23,LAL,0.0,123655000.0,0.0,zero-fill-default
+2023-24,LAL,0.0,136021000.0,0.0,zero-fill-default
+2024-25,LAL,0.0,140588000.0,0.0,zero-fill-default
+2025-26,LAL,0.0,154647000.0,0.0,zero-fill-default
+2012-13,MEM,0.0,58044000.0,0.0,zero-fill-default
+2013-14,MEM,0.0,58679000.0,0.0,zero-fill-default
+2014-15,MEM,0.0,63065000.0,0.0,zero-fill-default
+2015-16,MEM,0.0,70000000.0,0.0,zero-fill-default
+2016-17,MEM,0.0,94143000.0,0.0,zero-fill-default
+2017-18,MEM,0.0,99093000.0,0.0,zero-fill-default
+2018-19,MEM,6900000.0,101869000.0,0.06773405059439083,hand-curated:Gasol-era contracts
+2019-20,MEM,0.0,109140000.0,0.0,zero-fill-default
+2020-21,MEM,0.0,109140000.0,0.0,zero-fill-default
+2021-22,MEM,0.0,112414000.0,0.0,zero-fill-default
+2022-23,MEM,0.0,123655000.0,0.0,zero-fill-default
+2023-24,MEM,0.0,136021000.0,0.0,zero-fill-default
+2024-25,MEM,0.0,140588000.0,0.0,zero-fill-default
+2025-26,MEM,0.0,154647000.0,0.0,zero-fill-default
+2012-13,MIA,0.0,58044000.0,0.0,zero-fill-default
+2013-14,MIA,0.0,58679000.0,0.0,zero-fill-default
+2014-15,MIA,24400000.0,63065000.0,0.3869024022833584,"hand-curated:post-LeBron stretches: Beasley/Allen exits, contract waivers"
+2015-16,MIA,0.0,70000000.0,0.0,zero-fill-default
+2016-17,MIA,0.0,94143000.0,0.0,zero-fill-default
+2017-18,MIA,0.0,99093000.0,0.0,zero-fill-default
+2018-19,MIA,0.0,101869000.0,0.0,zero-fill-default
+2019-20,MIA,0.0,109140000.0,0.0,zero-fill-default
+2020-21,MIA,6700000.0,109140000.0,0.06138904159794759,hand-curated:Olynyk + Iguodala departures
+2021-22,MIA,0.0,112414000.0,0.0,zero-fill-default
+2022-23,MIA,0.0,123655000.0,0.0,zero-fill-default
+2023-24,MIA,0.0,136021000.0,0.0,zero-fill-default
+2024-25,MIA,0.0,140588000.0,0.0,zero-fill-default
+2025-26,MIA,0.0,154647000.0,0.0,zero-fill-default
+2012-13,MIL,0.0,58044000.0,0.0,zero-fill-default
+2013-14,MIL,0.0,58679000.0,0.0,zero-fill-default
+2014-15,MIL,0.0,63065000.0,0.0,zero-fill-default
+2015-16,MIL,0.0,70000000.0,0.0,zero-fill-default
+2016-17,MIL,0.0,94143000.0,0.0,zero-fill-default
+2017-18,MIL,0.0,99093000.0,0.0,zero-fill-default
+2018-19,MIL,0.0,101869000.0,0.0,zero-fill-default
+2019-20,MIL,0.0,109140000.0,0.0,zero-fill-default
+2020-21,MIL,0.0,109140000.0,0.0,zero-fill-default
+2021-22,MIL,0.0,112414000.0,0.0,zero-fill-default
+2022-23,MIL,0.0,123655000.0,0.0,zero-fill-default
+2023-24,MIL,0.0,136021000.0,0.0,zero-fill-default
+2024-25,MIL,0.0,140588000.0,0.0,zero-fill-default
+2025-26,MIL,0.0,154647000.0,0.0,zero-fill-default
+2012-13,MIN,0.0,58044000.0,0.0,zero-fill-default
+2013-14,MIN,0.0,58679000.0,0.0,zero-fill-default
+2014-15,MIN,5000000.0,63065000.0,0.07928327915642591,hand-curated:Love trade absorption flows
+2015-16,MIN,0.0,70000000.0,0.0,zero-fill-default
+2016-17,MIN,0.0,94143000.0,0.0,zero-fill-default
+2017-18,MIN,0.0,99093000.0,0.0,zero-fill-default
+2018-19,MIN,0.0,101869000.0,0.0,zero-fill-default
+2019-20,MIN,0.0,109140000.0,0.0,zero-fill-default
+2020-21,MIN,0.0,109140000.0,0.0,zero-fill-default
+2021-22,MIN,0.0,112414000.0,0.0,zero-fill-default
+2022-23,MIN,0.0,123655000.0,0.0,zero-fill-default
+2023-24,MIN,0.0,136021000.0,0.0,zero-fill-default
+2024-25,MIN,0.0,140588000.0,0.0,zero-fill-default
+2025-26,MIN,0.0,154647000.0,0.0,zero-fill-default
+2012-13,NOP,0.0,58044000.0,0.0,zero-fill-default
+2013-14,NOP,0.0,58679000.0,0.0,zero-fill-default
+2014-15,NOP,0.0,63065000.0,0.0,zero-fill-default
+2015-16,NOP,0.0,70000000.0,0.0,zero-fill-default
+2016-17,NOP,0.0,94143000.0,0.0,zero-fill-default
+2017-18,NOP,0.0,99093000.0,0.0,zero-fill-default
+2018-19,NOP,0.0,101869000.0,0.0,zero-fill-default
+2019-20,NOP,4600000.0,109140000.0,0.042147700201575954,hand-curated:AD trade dead salary
+2020-21,NOP,0.0,109140000.0,0.0,zero-fill-default
+2021-22,NOP,0.0,112414000.0,0.0,zero-fill-default
+2022-23,NOP,0.0,123655000.0,0.0,zero-fill-default
+2023-24,NOP,0.0,136021000.0,0.0,zero-fill-default
+2024-25,NOP,0.0,140588000.0,0.0,zero-fill-default
+2025-26,NOP,0.0,154647000.0,0.0,zero-fill-default
+2012-13,NYK,13700000.0,58044000.0,0.23602784094824616,hand-curated:amnesty era
+2013-14,NYK,0.0,58679000.0,0.0,zero-fill-default
+2014-15,NYK,0.0,63065000.0,0.0,zero-fill-default
+2015-16,NYK,0.0,70000000.0,0.0,zero-fill-default
+2016-17,NYK,0.0,94143000.0,0.0,zero-fill-default
+2017-18,NYK,12300000.0,99093000.0,0.1241258211982683,hand-curated:Knicks miscellaneous carry
+2018-19,NYK,0.0,101869000.0,0.0,zero-fill-default
+2019-20,NYK,8400000.0,109140000.0,0.07696536558548653,"hand-curated:Porzingis trade absorbed by Dallas, small carry remaining"
+2020-21,NYK,0.0,109140000.0,0.0,zero-fill-default
+2021-22,NYK,0.0,112414000.0,0.0,zero-fill-default
+2022-23,NYK,0.0,123655000.0,0.0,zero-fill-default
+2023-24,NYK,0.0,136021000.0,0.0,zero-fill-default
+2024-25,NYK,0.0,140588000.0,0.0,zero-fill-default
+2025-26,NYK,0.0,154647000.0,0.0,zero-fill-default
+2012-13,OKC,0.0,58044000.0,0.0,zero-fill-default
+2013-14,OKC,0.0,58679000.0,0.0,zero-fill-default
+2014-15,OKC,0.0,63065000.0,0.0,zero-fill-default
+2015-16,OKC,0.0,70000000.0,0.0,zero-fill-default
+2016-17,OKC,0.0,94143000.0,0.0,zero-fill-default
+2017-18,OKC,0.0,99093000.0,0.0,zero-fill-default
+2018-19,OKC,0.0,101869000.0,0.0,zero-fill-default
+2019-20,OKC,9800000.0,109140000.0,0.08979292651640096,hand-curated:Westbrook/PG trade-out dead money
+2020-21,OKC,0.0,109140000.0,0.0,zero-fill-default
+2021-22,OKC,0.0,112414000.0,0.0,zero-fill-default
+2022-23,OKC,0.0,123655000.0,0.0,zero-fill-default
+2023-24,OKC,0.0,136021000.0,0.0,zero-fill-default
+2024-25,OKC,0.0,140588000.0,0.0,zero-fill-default
+2025-26,OKC,0.0,154647000.0,0.0,zero-fill-default
+2012-13,ORL,3800000.0,58044000.0,0.06546757632141134,hand-curated:small
+2013-14,ORL,0.0,58679000.0,0.0,zero-fill-default
+2014-15,ORL,0.0,63065000.0,0.0,zero-fill-default
+2015-16,ORL,5400000.0,70000000.0,0.07714285714285715,hand-curated:post-Vucevic restructure
+2016-17,ORL,4400000.0,94143000.0,0.04673741011015158,hand-curated:small
+2017-18,ORL,0.0,99093000.0,0.0,zero-fill-default
+2018-19,ORL,4800000.0,101869000.0,0.047119339543924055,hand-curated:small
+2019-20,ORL,0.0,109140000.0,0.0,zero-fill-default
+2020-21,ORL,0.0,109140000.0,0.0,zero-fill-default
+2021-22,ORL,0.0,112414000.0,0.0,zero-fill-default
+2022-23,ORL,0.0,123655000.0,0.0,zero-fill-default
+2023-24,ORL,0.0,136021000.0,0.0,zero-fill-default
+2024-25,ORL,0.0,140588000.0,0.0,zero-fill-default
+2025-26,ORL,0.0,154647000.0,0.0,zero-fill-default
+2012-13,PHI,0.0,58044000.0,0.0,zero-fill-default
+2013-14,PHI,7600000.0,58679000.0,0.1295182262819748,hand-curated:Process era dead deals
+2014-15,PHI,9300000.0,63065000.0,0.14746689923095221,hand-curated:Process continues
+2015-16,PHI,8300000.000000001,70000000.0,0.11857142857142858,hand-curated:Process trades
+2016-17,PHI,10100000.0,94143000.0,0.10728360048012066,hand-curated:Process trades
+2017-18,PHI,0.0,99093000.0,0.0,zero-fill-default
+2018-19,PHI,0.0,101869000.0,0.0,zero-fill-default
+2019-20,PHI,0.0,109140000.0,0.0,zero-fill-default
+2020-21,PHI,0.0,109140000.0,0.0,zero-fill-default
+2021-22,PHI,6700000.0,112414000.0,0.05960111729855712,hand-curated:Process tail; Ben Simmons holdout dead noise
+2022-23,PHI,0.0,123655000.0,0.0,zero-fill-default
+2023-24,PHI,0.0,136021000.0,0.0,zero-fill-default
+2024-25,PHI,0.0,140588000.0,0.0,zero-fill-default
+2025-26,PHI,0.0,154647000.0,0.0,zero-fill-default
+2012-13,PHX,0.0,58044000.0,0.0,zero-fill-default
+2013-14,PHX,0.0,58679000.0,0.0,zero-fill-default
+2014-15,PHX,0.0,63065000.0,0.0,zero-fill-default
+2015-16,PHX,0.0,70000000.0,0.0,zero-fill-default
+2016-17,PHX,0.0,94143000.0,0.0,zero-fill-default
+2017-18,PHX,0.0,99093000.0,0.0,zero-fill-default
+2018-19,PHX,10500000.0,101869000.0,0.10307355525233387,hand-curated:Bender/Chriss/Knight dumps
+2019-20,PHX,0.0,109140000.0,0.0,zero-fill-default
+2020-21,PHX,0.0,109140000.0,0.0,zero-fill-default
+2021-22,PHX,0.0,112414000.0,0.0,zero-fill-default
+2022-23,PHX,0.0,123655000.0,0.0,zero-fill-default
+2023-24,PHX,0.0,136021000.0,0.0,zero-fill-default
+2024-25,PHX,0.0,140588000.0,0.0,zero-fill-default
+2025-26,PHX,0.0,154647000.0,0.0,zero-fill-default
+2012-13,POR,0.0,58044000.0,0.0,zero-fill-default
+2013-14,POR,0.0,58679000.0,0.0,zero-fill-default
+2014-15,POR,0.0,63065000.0,0.0,zero-fill-default
+2015-16,POR,0.0,70000000.0,0.0,zero-fill-default
+2016-17,POR,0.0,94143000.0,0.0,zero-fill-default
+2017-18,POR,4900000.0,99093000.0,0.0494484978757329,hand-curated:smaller
+2018-19,POR,0.0,101869000.0,0.0,zero-fill-default
+2019-20,POR,5300000.0,109140000.0,0.04856148066703317,hand-curated:Aminu/Hood expirations
+2020-21,POR,0.0,109140000.0,0.0,zero-fill-default
+2021-22,POR,0.0,112414000.0,0.0,zero-fill-default
+2022-23,POR,0.0,123655000.0,0.0,zero-fill-default
+2023-24,POR,0.0,136021000.0,0.0,zero-fill-default
+2024-25,POR,0.0,140588000.0,0.0,zero-fill-default
+2025-26,POR,0.0,154647000.0,0.0,zero-fill-default
+2012-13,SAC,0.0,58044000.0,0.0,zero-fill-default
+2013-14,SAC,0.0,58679000.0,0.0,zero-fill-default
+2014-15,SAC,0.0,63065000.0,0.0,zero-fill-default
+2015-16,SAC,0.0,70000000.0,0.0,zero-fill-default
+2016-17,SAC,0.0,94143000.0,0.0,zero-fill-default
+2017-18,SAC,0.0,99093000.0,0.0,zero-fill-default
+2018-19,SAC,0.0,101869000.0,0.0,zero-fill-default
+2019-20,SAC,0.0,109140000.0,0.0,zero-fill-default
+2020-21,SAC,0.0,109140000.0,0.0,zero-fill-default
+2021-22,SAC,9200000.0,112414000.0,0.08184034017115305,hand-curated:Hield/Buddy dead money before clearance
+2022-23,SAC,4600000.0,123655000.0,0.03720027495855404,"hand-curated:post-clearance year, small residual"
+2023-24,SAC,0.0,136021000.0,0.0,zero-fill-default
+2024-25,SAC,0.0,140588000.0,0.0,zero-fill-default
+2025-26,SAC,0.0,154647000.0,0.0,zero-fill-default
+2012-13,SAS,0.0,58044000.0,0.0,zero-fill-default
+2013-14,SAS,0.0,58679000.0,0.0,zero-fill-default
+2014-15,SAS,0.0,63065000.0,0.0,zero-fill-default
+2015-16,SAS,0.0,70000000.0,0.0,zero-fill-default
+2016-17,SAS,0.0,94143000.0,0.0,zero-fill-default
+2017-18,SAS,0.0,99093000.0,0.0,zero-fill-default
+2018-19,SAS,0.0,101869000.0,0.0,zero-fill-default
+2019-20,SAS,0.0,109140000.0,0.0,zero-fill-default
+2020-21,SAS,0.0,109140000.0,0.0,zero-fill-default
+2021-22,SAS,0.0,112414000.0,0.0,zero-fill-default
+2022-23,SAS,0.0,123655000.0,0.0,zero-fill-default
+2023-24,SAS,0.0,136021000.0,0.0,zero-fill-default
+2024-25,SAS,0.0,140588000.0,0.0,zero-fill-default
+2025-26,SAS,0.0,154647000.0,0.0,zero-fill-default
+2012-13,TOR,0.0,58044000.0,0.0,zero-fill-default
+2013-14,TOR,11000000.0,58679000.0,0.18746059067127932,hand-curated:Bargnani trade absorbed by NYK
+2014-15,TOR,0.0,63065000.0,0.0,zero-fill-default
+2015-16,TOR,0.0,70000000.0,0.0,zero-fill-default
+2016-17,TOR,0.0,94143000.0,0.0,zero-fill-default
+2017-18,TOR,0.0,99093000.0,0.0,zero-fill-default
+2018-19,TOR,0.0,101869000.0,0.0,zero-fill-default
+2019-20,TOR,0.0,109140000.0,0.0,zero-fill-default
+2020-21,TOR,0.0,109140000.0,0.0,zero-fill-default
+2021-22,TOR,0.0,112414000.0,0.0,zero-fill-default
+2022-23,TOR,0.0,123655000.0,0.0,zero-fill-default
+2023-24,TOR,0.0,136021000.0,0.0,zero-fill-default
+2024-25,TOR,0.0,140588000.0,0.0,zero-fill-default
+2025-26,TOR,0.0,154647000.0,0.0,zero-fill-default
+2012-13,UTA,0.0,58044000.0,0.0,zero-fill-default
+2013-14,UTA,0.0,58679000.0,0.0,zero-fill-default
+2014-15,UTA,0.0,63065000.0,0.0,zero-fill-default
+2015-16,UTA,0.0,70000000.0,0.0,zero-fill-default
+2016-17,UTA,0.0,94143000.0,0.0,zero-fill-default
+2017-18,UTA,0.0,99093000.0,0.0,zero-fill-default
+2018-19,UTA,0.0,101869000.0,0.0,zero-fill-default
+2019-20,UTA,0.0,109140000.0,0.0,zero-fill-default
+2020-21,UTA,0.0,109140000.0,0.0,zero-fill-default
+2021-22,UTA,0.0,112414000.0,0.0,zero-fill-default
+2022-23,UTA,0.0,123655000.0,0.0,zero-fill-default
+2023-24,UTA,0.0,136021000.0,0.0,zero-fill-default
+2024-25,UTA,0.0,140588000.0,0.0,zero-fill-default
+2025-26,UTA,0.0,154647000.0,0.0,zero-fill-default
+2012-13,WAS,0.0,58044000.0,0.0,zero-fill-default
+2013-14,WAS,0.0,58679000.0,0.0,zero-fill-default
+2014-15,WAS,0.0,63065000.0,0.0,zero-fill-default
+2015-16,WAS,0.0,70000000.0,0.0,zero-fill-default
+2016-17,WAS,8800000.0,94143000.0,0.09347482022030316,"hand-curated:Wall extension begins, small carry"
+2017-18,WAS,0.0,99093000.0,0.0,zero-fill-default
+2018-19,WAS,0.0,101869000.0,0.0,zero-fill-default
+2019-20,WAS,0.0,109140000.0,0.0,zero-fill-default
+2020-21,WAS,4400000.0,109140000.0,0.04031519149715961,hand-curated:Wall contract still tail
+2021-22,WAS,0.0,112414000.0,0.0,zero-fill-default
+2022-23,WAS,6500000.0,123655000.0,0.052565605919695925,hand-curated:Beal extension begins
+2023-24,WAS,11400000.0,136021000.0,0.08381058807095965,hand-curated:Beal trade absorbed by PHX
+2024-25,WAS,6800000.0,140588000.0,0.04836828178791931,hand-curated:Porzingis salary noise
+2025-26,WAS,0.0,154647000.0,0.0,zero-fill-default
