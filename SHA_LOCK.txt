@@ -42,3 +42,28 @@ Verification:
         data/clearance_events_path_b_additions.csv \
         data/event_regime_classification.csv \
         data/event_controls.csv
+
+
+## Path C v1.0
+
+Pre-registration file: PRE_REG_PATH_C_LOCKED.md
+Commit SHA:            93171e9
+Locked at:             2026-06-02
+Signed off by:         mr.nathanhumphrey@gmail.com
+Scope:                 Rigorous follow-up to Path B (confirmed-bimodal
+                       disposition 1 at marginal KS p=0.0487, regime
+                       β=2.07 p=0.023). Tests panel CCF + two-way FE
+                       (team + season) + Wilson's unexpected-vs-expected
+                       clearance natural-treatment split + within-team
+                       longitudinal peak-lag distribution.
+
+Data acquisition scope: dead-money historical panel acquired at
+fire time (HoopsHype priority, Spotrac fallback, hand-augmentation,
+zero-fill default). Acquisition method locked; data CSV committed
+at fire.
+
+Pre-committed disposition cascade (§4): six buckets. Walk-back
+rescue forbidden.
+
+Verification:
+    git -C "D:/NBA_Cap_Phase" show 93171e9 -- PRE_REG_PATH_C_LOCKED.md
